@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CatPhotoApp</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1 class="top">CatPhotoApp</h1>
+      <section class="cat-top">
+        <h2>Cat Photos</h2>
+        <p>
+          Everyone loves
+          <a
+            href="https://pawspace.in/wp-content/uploads/2021/09/siamese-cat-1.jpg"
+            >cute cats</a
+          >
+          online!
+        </p>
+        <p>
+          See more
+          <a target="_blank" href="gallery.html">cat photos</a>
+          in our gallery.
+        </p>
+      </section>
+      <h2 class="center">Cat Lists</h2>
+      <section class="cat">
+        <div class="cat-section">
+          <div class="cat-list">
+            <h3>Things cats love:</h3>
+            <ul>
+              <li>Catnip</li>
+              <li>Laser pointers</li>
+              <li>Lasagna</li>
+            </ul>
+          </div>
+          <figure>
+            <img
+              src="https://cattamboo.com/wp-content/uploads/2016/02/THE-CAT-AND-THE-LASER.jpg"
+              alt="A cat chasing a laser pointer"
+            />
+            <figcaption>Cats <em>love</em> laser pointers.</figcaption>
+          </figure>
+        </div>
+
+        <div class="cat-section">
+          <div class="cat-list">
+            <h3>Top 3 things cats hate:</h3>
+            <ol>
+              <li>Flea treatment</li>
+              <li>Cleaning products</li>
+              <li>Other cats</li>
+            </ol>
+          </div>
+          <figure>
+            <img
+              src="https://media.hswstatic.com/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3NodXR0ZXJzdG9jay0yMjc4Nzc2MTg3LWhlcm8uanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo4Mjh9LCJ0b0Zvcm1hdCI6ImF2aWYifX0="
+              alt="Three kittens sitting next to each other outside"
+            />
+            <figcaption>Cats <strong>hate</strong> other cats.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section>
+        <h2 class="center">Cat Form</h2>
+        <form action="https://freecatphotoapp.com/submit-cat-photo">
+          <fieldset>
+            <legend>Is your cat an indoor or outdoor cat?</legend>
+            <label
+              ><input
+                id="indoor"
+                type="radio"
+                name="indoor-outdoor"
+                value="indoor"
+                checked
+              />
+              Indoor</label
+            >
+            <label
+              ><input
+                id="outdoor"
+                type="radio"
+                name="indoor-outdoor"
+                value="outdoor"
+              />
+              Outdoor</label
+            >
+          </fieldset>
+          <fieldset>
+            <legend>What's your cat's personality?</legend>
+            <input
+              id="loving"
+              type="checkbox"
+              name="personality"
+              value="loving"
+              checked
+            />
+            <label for="loving">Loving</label>
+            <input id="lazy" type="checkbox" name="personality" value="lazy" />
+            <label for="lazy">Lazy</label>
+            <input
+              id="energetic"
+              type="checkbox"
+              name="personality"
+              value="energetic"
+            />
+            <label for="energetic">Energetic</label>
+          </fieldset>
+          <input
+            type="text"
+            name="catphotourl"
+            placeholder="cat photo URL"
+            required
+          />
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>
+        Picture sources:
+        <a href="https://pawspace.in/about-siamese-cats/">pawspace.in</a>
+        <a href="https://cattamboo.com/are-laser-pointers-bad-for-cats/"
+          >cattamboo.com</a
+        >
+        <a
+          href="https://animals.howstuffworks.com/pets/most-common-cat-breeds.htm"
+          >howstuffworks.com</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
